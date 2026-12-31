@@ -195,8 +195,10 @@ td{padding:7px 8px;border-bottom:1px solid var(--bdr);vertical-align:middle}
       <option value="2">WH2 — Richmond</option>
       <option value="4">WH4 — Lancaster</option>
       <option value="7">WH7 — San Jose</option>
+      <option value="8">WH8 — Greenfield</option>
       <option value="9">WH9 — Watsonville</option>
       <option value="11">WH11 — Vista</option>
+      <option value="12">WH12 — San Marcos</option>
     </select>
     <button onclick="startCounting()">Start Counting</button>
     <button id="supBtn" onclick="trySupervisor()" style="width:100%;background:transparent;color:var(--muted);border:1px solid var(--bdr);border-radius:8px;padding:11px;font-size:13px;font-family:var(--sans);font-weight:600;cursor:pointer;-webkit-appearance:none;margin-top:10px;touch-action:manipulation">&#128065; Supervisor Dashboard</button>
@@ -504,7 +506,7 @@ td{padding:7px 8px;border-bottom:1px solid var(--bdr);vertical-align:middle}
 <script src="wh7_map.js"></script>
 <script>
 // ── VERSION ───────────────────────────────────────────────────────────
-var APP_VERSION='p6.1g · 2026-11-17';
+var APP_VERSION='p6.1h · 2026-12-30';
 var SUBMIT_ENDPOINT='https://scl-api-proxy.danielvudoan.workers.dev/submit-count';
 var SUBMIT_TIMEOUT_MS=15000;
 
@@ -1287,7 +1289,7 @@ var _wh1MapInstance=null;
 var _binPickerMode=''; // 'init' (first-time after confirmWh) or 'change' (mid-session from Change btn)
 
 // ── MODAL ─────────────────────────────────────────────────────────────
-var WH_LABELS={'1':'COLLINS','2':'RICHMOND','4':'LANCASTER','7':'SAN JOSE','9':'WATSONVILLE','11':'VISTA'};
+var WH_LABELS={'1':'COLLINS','2':'RICHMOND','4':'LANCASTER','7':'SAN JOSE','8':'GREENFIELD','9':'WATSONVILLE','11':'VISTA','12':'SAN MARCOS'};
 // p6.1a — Bin-map registry. Warehouses with a tappable bin map. Add '11':'WH11Map','4':'WH4Map' as those maps ship.
 var BIN_MAPS={'1':'WH1Map','2':'WH2Map','4':'WH4Map','7':'WH7Map','11':'WH11Map'};
 function mapForWh(wh){ var g=BIN_MAPS[String(wh)]; return (g&&window[g]&&window[g].render)?window[g]:null; }
